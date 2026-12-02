@@ -43,17 +43,41 @@
 <p>CineStream is a <strong>discovery app</strong>. It shows film and series information, the
 official trailer link, and where a title can be watched on a licensed service in your country.
 It does not host, stream, download or play films or series itself. This policy explains what
-the app does with information.</p>
+the app does with information, including the optional account.</p>
 
-<h2>1. Information we do not collect</h2>
+<h2>1. Browsing without an account</h2>
+<p>Browsing, search, trailers and watch-provider links need no account. Without one we do not
+collect your name, email address, contacts, files, photos, location, microphone or camera data,
+and the app requests none of those permissions.</p>
+
+<h2>2. Optional account</h2>
+<p>You may create an account to have server-held data tied to you. Creating one is entirely
+optional and the catalogue stays usable if you never do. When you register or sign in with an
+email address and password we process:</p>
 <ul>
-  <li>No account, sign-up, e-mail address or phone number is requested or stored.</li>
-  <li>We do not run a backend that stores your searches, watch history or preferences.</li>
-  <li>We do not collect your name, contacts, files, photos, location, microphone or camera data,
-      and the app requests none of those permissions.</li>
+  <li><strong>Email address</strong> — used as the account identifier and to send the
+      verification code.</li>
+  <li><strong>Password</strong> — sent over HTTPS and stored only as a salted hash on the
+      server. It is never stored in the app or in logs.</li>
+  <li><strong>Display name</strong> — only if you type one.</li>
+  <li><strong>Device details</strong> — app version, build number, device model and Android
+      version, so a support request can be matched to a build.</li>
+  <li><strong>Distribution channel</strong> — whether the account was created through the
+      Google Play build or the GitHub/sideload build, so the operator can separate the two
+      audiences.</li>
+  <li><strong>Sign-in records</strong> — the time of sign-up/sign-in and the authentication
+      method used (email and password). These records are kept for support and abuse handling;
+      they never contain your password.</li>
 </ul>
+<p>The app keeps only the session token and your email address in app-private storage, so it can
+show you as signed in. Signing out deletes them from the device.</p>
 
-<h2>2. Information processed when you use the app</h2>
+<h2>3. Account deletion</h2>
+<p>You can ask for the account and its stored data to be deleted at any time by writing to the
+address in section 11; deletion is processed on the server and the app's local session is
+cleared. Uninstalling the app removes everything it stored locally.</p>
+
+<h2>4. Information processed when you use the app</h2>
 <p>To show the catalogue the app sends ordinary network requests to these services. As with any
 web request, the service receives your device&rsquo;s IP address and basic request data:</p>
 <ul>
@@ -67,48 +91,49 @@ web request, the service receives your device&rsquo;s IP address and basic reque
       <a href="https://policies.google.com/technologies/ads" rel="noopener">How Google uses
       information</a> and the
       <a href="https://policies.google.com/privacy" rel="noopener">Google privacy policy</a>.</li>
+  <li><strong>The CineStream server</strong> &mdash; serves the app&rsquo;s first-start
+      configuration (which includes the ad units) and the account API, and keeps the app log
+      described in section 2.</li>
 </ul>
 
-<h2>3. Links that leave the app</h2>
+<h2>5. Links that leave the app</h2>
 <p>Trailer buttons and &ldquo;watch&rdquo; buttons open the official trailer on YouTube or the
 licensed streaming service&rsquo;s own app or website. Once you leave CineStream, the privacy
 policy of that service applies. CineStream receives no information about what you do there.</p>
 
-<h2>4. Advertising choices</h2>
+<h2>6. Advertising choices</h2>
 <p>You can limit ad personalisation at any time in Android under
 <strong>Settings &rarr; Google &rarr; Ads</strong> (reset or delete the advertising ID, or opt out
 of personalised ads). Ads continue to appear, but are not personalised.</p>
 
-<h2>5. Local data</h2>
-<p>Aside from Android&rsquo;s normal app cache, the app stores no personal data on your device.
-A list of titles that must not be listed is bundled with the app and may be refreshed from a
-public file; that list contains title names only, never user data.</p>
+<h2>7. Local data</h2>
+<p>Aside from Android&rsquo;s normal app cache, the app stores an installation identifier, the
+blocked-title list and — only if you sign in — the session token and your email address. All of
+it lives in app-private storage and none of it is readable by other apps.</p>
 
-<h2>6. Children</h2>
+<h2>8. Children</h2>
 <p>CineStream is not directed to children under 13. We do not knowingly collect personal
 information from children. If you believe a child has provided personal information, contact us
 and we will act on it.</p>
 
-<h2>7. Data retention and deletion</h2>
-<p>We hold no server-side user data, so there is nothing for us to retain or delete. Uninstalling
-the app removes everything it stored locally. Data processed by TMDB, Google AdMob or a streaming
-service you open is governed by that provider&rsquo;s policy and retention terms.</p>
+<h2>9. Data retention and deletion</h2>
+<p>If you have no account, there is no server-side profile to retain. If you do, the account,
+its device records and its sign-in records are kept until you ask for deletion (section 3), and
+the operator prunes analytics logs on the schedule configured for the app. Data processed by
+TMDB, Google AdMob or a streaming service you open is governed by that provider&rsquo;s policy
+and retention terms.</p>
 
-<h2>8. Security</h2>
-<p>All requests the app makes use HTTPS. The app ships with no analytics SDK, no crash reporter
-and no third-party tracking library other than the advertising SDK described above.</p>
+<h2>10. Security and changes</h2>
+<p>All requests the app makes use HTTPS, passwords are stored as hashes, and the app ships with
+no analytics SDK, no crash reporter and no third-party tracking library other than the
+advertising SDK described above. If this policy changes, the updated version is published on
+this page with a new &ldquo;Last updated&rdquo; date.</p>
 
-<h2>9. Copyright and takedowns</h2>
+<h2>11. Copyright, takedowns and contact</h2>
 <p>CineStream lists only publicly available catalogue metadata and links to licensed services.
 Rights holders can request removal of a title; see the
-<a href="./takedown-policy.html">Copyright and Takedown Policy</a>.</p>
-
-<h2>10. Changes to this policy</h2>
-<p>If this policy changes, the updated version is published on this page with a new
-&ldquo;Last updated&rdquo; date.</p>
-
-<h2>11. Contact</h2>
-<p>Questions about this policy: <a href="mailto:alok.ak639@gmail.com">alok.ak639@gmail.com</a></p>
+<a href="./takedown-policy.html">Copyright and Takedown Policy</a>. Questions about this policy,
+or an account deletion request: <a href="mailto:alok.ak639@gmail.com">alok.ak639@gmail.com</a>.</p>
 
 <hr>
 <footer>&copy; 2026 CineStream. All rights reserved.</footer>
