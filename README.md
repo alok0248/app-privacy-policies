@@ -5,6 +5,7 @@ This repository hosts **public-facing** privacy policies, store-listing copy, an
 Each app has its own folder:
 
 - [`screen-recorder/`](./screen-recorder/) — Screen Recorder (Android, package `com.screenrecorder.pro`)
+- [`cinestream/`](./cinestream/) — CineStream (Android, package `com.aldeveloler.cinestream`)
 
 ## Per-app folder contents
 
